@@ -1,0 +1,6 @@
+{
+  "name": "Saraya Al Alfi",
+  "description": "A modern Android-inspired restaurant application for Saraya Al Alfi (سرايا الألفي), featuring a premium food menu, offers, shopping cart, checkout, order tracking, and custom themes in Arabic and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
